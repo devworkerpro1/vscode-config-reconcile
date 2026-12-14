@@ -1,0 +1,20 @@
+{
+  "appName": "Inventory Tracker",
+  "version": "1.1.0",
+  "database": {
+    "host": "prod-db.internal",
+    "port": 5432,
+    "name": "inventory_prod"
+  },
+  "features": {
+    "darkMode": true,
+    "exportCsv": false
+  },
+  "api": {
+    "timeout": 10000,
+    "retries": 5
+  },
+  "logging": {
+    "level": "info"
+  }
+}
